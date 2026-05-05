@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34525.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mod translation", "mod translation.csproj", "{CE598A1C-CB7A-4F18-9EA2-19132EAD6C52}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE598A1C-CB7A-4F18-9EA2-19132EAD6C52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE598A1C-CB7A-4F18-9EA2-19132EAD6C52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE598A1C-CB7A-4F18-9EA2-19132EAD6C52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE598A1C-CB7A-4F18-9EA2-19132EAD6C52}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DFFB46D0-B72A-4872-919A-AA3A92ADF282}
+	EndGlobalSection
+EndGlobal
